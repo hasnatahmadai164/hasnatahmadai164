@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Hasnat%20Ahmad&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Agentic%20AI%20Engineer&descAlignY=58&descSize=22" alt="Hasnat Ahmad banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7F00FF&height=230&section=header&text=Hasnat%20Ahmad&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Agentic%20AI%20Engineer&descAlignY=58&descSize=22" alt="Hasnat Ahmad banner" />
 
 <a href="https://github.com/hasnatahmadai164">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=720&lines=I+build+agentic+AI+systems;RAG+%7C+Voice+Agents+%7C+MCP+Servers+%7C+Multi-Agent+Workflows;Python+%7C+LangChain+%7C+LangGraph+%7C+FastAPI;I+also+teach+AI+engineering" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7F00FF&center=true&vCenter=true&width=720&lines=I+build+agentic+AI+systems;RAG+%7C+Voice+Agents+%7C+MCP+Servers+%7C+Multi-Agent+Workflows;Python+%7C+LangChain+%7C+LangGraph+%7C+FastAPI;I+also+teach+AI+engineering" alt="Typing animation" />
 </a>
 
 <br/>
 
 <a href="https://www.linkedin.com/in/hasnat-ahmad-ai/"><img src="https://img.shields.io/badge/LinkedIn-16K%2B%20followers-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/hasnatahmadai164?tab=followers"><img src="https://img.shields.io/github/followers/hasnatahmadai164?style=for-the-badge&logo=github&color=181717" alt="GitHub followers" /></a>
-<img src="https://komarev.com/ghpvc/?username=hasnatahmadai164&label=Profile+views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=hasnatahmadai164&label=Profile+views&color=7F00FF&style=for-the-badge" alt="Profile views" />
 
 </div>
 
@@ -65,31 +65,31 @@ I also teach. I've trained students from Australia, Switzerland, USA and UK in A
   <tr>
     <td width="50%">
       <a href="https://github.com/hasnatahmadai164/agentforge">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=hasnatahmadai164&repo=agentforge&theme=tokyonight&hide_border=true" alt="agentforge" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=hasnatahmadai164&repo=agentforge&theme=tokyonight&hide_border=true&title_color=B266FF&icon_color=7F00FF" alt="agentforge" />
       </a>
     </td>
+    <td width="50%">
+      <a href="https://github.com/hasnatahmadai164/grounded-rag">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=hasnatahmadai164&repo=grounded-rag&theme=tokyonight&hide_border=true&title_color=B266FF&icon_color=7F00FF" alt="grounded-rag" />
+      </a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%">
       <a href="https://github.com/hasnatahmadai164/agent-failure-lab">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=hasnatahmadai164&repo=agent-failure-lab&theme=tokyonight&hide_border=true" alt="agent-failure-lab" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=hasnatahmadai164&repo=agent-failure-lab&theme=tokyonight&hide_border=true&title_color=B266FF&icon_color=7F00FF" alt="agent-failure-lab" />
       </a>
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <a href="https://github.com/hasnatahmadai164/switchboard-mcp">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=hasnatahmadai164&repo=switchboard-mcp&theme=tokyonight&hide_border=true" alt="switchboard-mcp" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/hasnatahmadai164/apex-gadgets-customer-support-agent">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=hasnatahmadai164&repo=apex-gadgets-customer-support-agent&theme=tokyonight&hide_border=true" alt="apex-gadgets-customer-support-agent" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=hasnatahmadai164&repo=switchboard-mcp&theme=tokyonight&hide_border=true&title_color=B266FF&icon_color=7F00FF" alt="switchboard-mcp" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/hasnatahmadai164/apex-gadgets-email-support-agent">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=hasnatahmadai164&repo=apex-gadgets-email-support-agent&theme=tokyonight&hide_border=true" alt="apex-gadgets-email-support-agent" />
+      <a href="https://github.com/hasnatahmadai164/apex-gadgets-customer-support-agent">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=hasnatahmadai164&repo=apex-gadgets-customer-support-agent&theme=tokyonight&hide_border=true&title_color=B266FF&icon_color=7F00FF" alt="apex-gadgets-customer-support-agent" />
       </a>
     </td>
     <td width="50%"></td>
@@ -97,25 +97,10 @@ I also teach. I've trained students from Australia, Switzerland, USA and UK in A
 </table>
 
 - **agentforge:** more than 60 hands-on projects for learning agentic AI, RAG, MCP servers and LLM apps, plus 10 practice exercises. The tests need no API key.
+- **grounded-rag:** citation-first question answering over private documents. It uses hybrid retrieval, enforces permissions on every query, runs a bounded LangGraph loop, and ships an evaluation harness that measures quality, security, latency and cost.
 - **agent-failure-lab:** twelve ways LLM agents fail in production, each reproducible without an API key and paired with a tested fix.
 - **switchboard-mcp:** a remote MCP server with OAuth 2.1 that exposes Postgres, Pinecone, Google Sheets, Gmail and Calendar as tools.
-- **apex-gadgets-customer-support-agent:** a chat support agent that handles product questions, orders and tickets and asks for confirmation before it writes anything.
-- **apex-gadgets-email-support-agent:** the same idea over email. It triages a Gmail inbox, then replies, escalates to a human or filters the message out.
-
-## GitHub stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=hasnatahmadai164&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hasnatahmadai164&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=hasnatahmadai164&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hasnatahmadai164&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
-
-<img src="https://raw.githubusercontent.com/hasnatahmadai164/hasnatahmadai164/output/github-snake-dark.svg" alt="Contribution snake" />
-
-</div>
+- **apex-gadgets-customer-support-agent:** a chat support agent that handles product questions, orders and tickets, and asks for confirmation before it writes anything.
 
 ## Let's talk
 
@@ -125,6 +110,6 @@ I'm happy to talk about agents, RAG, voice AI or something you want built.
 
 <a href="https://www.linkedin.com/in/hasnat-ahmad-ai/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7F00FF&height=120&section=footer" alt="footer" />
 
 </div>
