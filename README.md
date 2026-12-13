@@ -1,127 +1,31 @@
 # Hi, I'm Hasnat Ahmad
 
-**Agentic AI Engineer | AI Agents | RAG Systems | Voice AI | Python**
+I build AI agents for businesses: support chatbots, voice agents and tools that take repetitive work off people's plates. Most of it is Python, Langchain, LangGraph and FastAPI.
 
-I build production-ready AI systems that automate business workflows, improve customer support, and solve real-world problems.
+Over the last four years I've shipped AI applications in e-commerce, healthcare and real estate.
 
-Over the last **4 years**, I've worked with international clients to design and deploy AI applications across e-commerce, healthcare, and real estate.
+## What I've built
 
----
+- Customer support chatbots for online stores. They use RAG over the company's own knowledge base to answer questions about products, pricing and policies.
+- Voice agents for hospitals and real estate companies. They book appointments, qualify leads and pick up inbound calls.
+- A multi-agent system for a US client, built with LangGraph and FastAPI, to automate internal operations and some of the decisions around them.
+- An MCP server, written from scratch for an international client, that gives AI applications secure access to the client's tools.
 
-## What I Do
+## Open source
 
-* Build Agentic AI systems using LangChain and LangGraph
-* Develop production-ready RAG applications
-* Create AI Voice Agents for customer interactions
-* Design Multi-Agent systems for business automation
-* Build MCP Servers from scratch
-* Deploy AI applications on Azure
-* Develop REST APIs using FastAPI
-* Integrate OpenAI and other LLM APIs into production applications
+- [apex-gadgets-customer-support-agent](https://github.com/hasnatahmadai164/apex-gadgets-customer-support-agent): a chat support agent for an online phone and laptop store. It handles product questions, orders and tickets, and asks for confirmation before it writes anything.
+- [apex-gadgets-email-support-agent](https://github.com/hasnatahmadai164/apex-gadgets-email-support-agent): the same idea over email. It watches a Gmail inbox, triages each message, then replies, escalates to a human, or filters it out.
+- [switchboard-mcp](https://github.com/hasnatahmadai164/switchboard-mcp): a remote MCP server with OAuth 2.1 that exposes Postgres, Pinecone, Google Sheets, Gmail and Calendar as tools.
+- [agent-failure-lab](https://github.com/hasnatahmadai164/agent-failure-lab): twelve ways LLM agents fail in production. Each one reproduces without an API key and comes with a tested fix.
 
----
+## What I work with
 
-## Tech Stack
-
-### Languages
-
-* Python
-* SQL
-
-### AI & LLM Frameworks
-
-* LangChain
-* LangGraph
-* OpenAI API
-* RAG
-* AI Agents
-* Voice Agents
-* MCP
-
-### Backend
-
-* FastAPI
-* REST APIs
-
-### Databases & Vector Databases
-
-* PostgreSQL
-* MongoDB
-* Pinecone
-* Qdrant
-* Supabase
-
-### AI Tools
-
-* ElevenLabs
-* Claude Code
-* Cursor
-* Microsoft Foundry
-
-### DevOps
-
-* Docker
-* Git
-* GitHub
-* CI/CD
-* Azure Deployment
-
-### Automation
-
-* n8n
-
----
-
-## Selected Projects
-
-### AI Customer Support Chatbots
-
-Built RAG-powered customer support chatbots for e-commerce businesses capable of answering product, pricing, and policy-related questions using company knowledge bases.
-
-### AI Voice Agents
-
-Developed AI Voice Agents for hospitals and real estate companies to automate appointment booking, customer qualification, and inbound phone conversations.
-
-### Multi-Agent Business Automation
-
-Designed and implemented LangGraph-based Multi-Agent systems with FastAPI for a U.S. client to automate internal business operations and decision-making workflows.
-
-### MCP Server
-
-Built a production-ready Model Context Protocol (MCP) server from scratch for an international client to enable secure tool integrations for AI applications.
-
----
+Python and SQL. LangChain, LangGraph and the OpenAI API for agents and RAG. FastAPI for the backend. Postgres, MongoDB, Pinecone, Qdrant and Supabase for data. ElevenLabs for voice agents and n8n for automation. Docker, Git, CI/CD and Azure to get things deployed. Day to day I use Claude Code and Cursor, and I've worked with Microsoft Foundry.
 
 ## Teaching
 
-Alongside client work, I've trained **15+ international students** from:
+I also teach. I've trained students from Australia, India, Switzerland, USA and UK in AI engineering, agentic AI, RAG and getting AI apps into production.
 
-* Australia
-* India
-* Switzerland
-* Bangladesh
+## Say hello
 
-on AI Engineering, Agentic AI, RAG, and production AI development.
-
----
-
-## Experience Highlights
-
-* 3+ years building AI systems
-* International client experience
-* Production AI applications
-* Multi-Agent architectures
-* RAG pipelines
-* Voice AI solutions
-* API development and deployment
-* Business process automation
-
----
-
-## Connect With Me
-
-I'm always interested in discussing AI Engineering, Agentic AI, RAG, Voice AI, and opportunities to build production AI systems.
-
-* LinkedIn: 15K+ followers
-* GitHub: Building production AI projects and open-source tools
-
+I'm happy to talk about agents, RAG, voice AI or something you want built. You can find me on [LinkedIn](https://www.linkedin.com/in/hasnat-ahmad-ai/), where 16000+ people follow along.
